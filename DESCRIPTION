@@ -1,47 +1,37 @@
-Package: SOmap
+Package: somap2
 Type: Package
-Title: Southern Ocean maps
-Version: 0.6.2.9005
-Authors@R: c(person("Dale", "Maschette", email = "dale.maschette@aad.gov.au", role = c("aut", "cre")),
-             person("Michael", "Sumner", role = "aut"),
+Title: Southern Ocean Maps
+Version: 0.1.0
+Authors@R: c(person("Michael", "Sumner", role = c("aut", "cre"), email = "michael.sumner@aad.gov.au"),
+             person("Dale", "Maschette", role = "aut"),
              person("Ben", "Raymond", role = "aut"))
-Description: Create publication-quality Southern Ocean maps in a simple manner with multiple management layer options. Future versions will have the option of adding extra rounded legends for other layers. 
-URL: https://github.com/AustralianAntarcticDivision/SOmap
-BugReports: https://github.com/AustralianAntarcticDivision/SOmap/issues
+Description: Create publication-quality Southern Ocean maps with management
+    layers, ocean fronts, and customizable legends. Builds on 'terra', 'sf',
+    and the hypertidy ecosystem for modern geospatial data handling. Successor
+    to the 'SOmap' package.
 License: GPL (>= 2)
 Encoding: UTF-8
-LazyData: true
-LazyDataCompression: xz
-RoxygenNote: 7.3.1
-Roxygen: list(markdown = TRUE)
-Depends: R (>= 3.6.0), raster, sp
+Depends: R (>= 4.1.0)
 Imports:
-    assertthat,
-    dplyr,
-    ggplot2,
-    glue,
-    graticule,
-    methods,
-    proj4,
-    reproj (>= 0.4.0),
-    rlang,
-    sf (>= 0.7-3),
-    spbabel,
-    spex (>= 0.6.0),
-    stars,
     terra,
+    sf,
+    reproj (>= 0.4.0),
     vapour (>= 0.9.5),
-    tabularaster,
-    tibble,
-    uuid
+    ggplot2,
+    rlang,
+    sodata
 Suggests:
-    adehabitatLT,
-    covr,
-    ggnewscale,
-    knitr,
-    maps,
-    rmarkdown,
-    testthat (>= 2.1.0),
+    gproj,
+    sds,
+    ximage,
     palr,
-    vdiffr
+    testthat (>= 3.0.0),
+    vdiffr,
+    knitr,
+    rmarkdown
+RoxygenNote: 7.3.3
+Roxygen: list(markdown = TRUE)
+URL: https://github.com/AustralianAntarcticDivision/somap2
+BugReports: https://github.com/AustralianAntarcticDivision/somap2/issues
 VignetteBuilder: knitr
+Remotes: AustralianAntarcticDivision/sodata, hypertidy/gproj, hypertidy/sds

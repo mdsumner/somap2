@@ -2,6 +2,8 @@
 % Please edit documentation in R/SOmap-package.R
 \docType{package}
 \name{SOmap-package}
+\alias{somap2}
+\alias{somap2-package}
 \alias{SOmap-package}
 \title{\pkg{SOmap}}
 \description{
@@ -10,17 +12,17 @@ Create publication-quality Southern Ocean maps in a simple manner with multiple 
 \seealso{
 Useful links:
 \itemize{
-  \item \url{https://github.com/AustralianAntarcticDivision/SOmap}
-  \item Report bugs at \url{https://github.com/AustralianAntarcticDivision/SOmap/issues}
+  \item \url{https://github.com/AustralianAntarcticDivision/somap2}
+  \item Report bugs at \url{https://github.com/AustralianAntarcticDivision/somap2/issues}
 }
 
 }
 \author{
-\strong{Maintainer}: Dale Maschette \email{dale.maschette@aad.gov.au}
+\strong{Maintainer}: Michael Sumner \email{michael.sumner@aad.gov.au}
 
 Authors:
 \itemize{
-  \item Michael Sumner
+  \item Dale Maschette
   \item Ben Raymond
 }
 

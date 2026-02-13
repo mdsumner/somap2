@@ -18,7 +18,7 @@
 #' @export
 #' @examples
 #' \dontrun{
-#'   SOmap_auto()
+#'   SOmap_auto(cbind(100:105, -42:-47))
 #'   pts <- cbind(lon = runif(1e6, min = -180, max = 180), lat = runif(1e6, min = -90, max = 90))
 #'   bin <- SObin(pts[, 1], pts[, 2], add = TRUE)
 #' }
